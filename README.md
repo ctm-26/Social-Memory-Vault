@@ -1,19 +1,12 @@
 # Social Memory Vault
 
-An explainable **sparse graph-vector memory layer** for large-language-model systems.
-
-Social Memory Vault combines two retrieval signals:
-
-- a **vector layer** for similarity between a query and stored memory text,
-- a **graph layer** for typed, weighted relationships between memories.
-
-The result is a small GraphRAG-style research prototype that can explain not only which memory was retrieved, but which graph path contributed to that result.
+A Python library that ranks memories using text similarity and relationships between records. Each result can show which path through the graph helped it surface.
 
 ## Status
 
-**Research prototype, version 0.1.0.**
+**Research prototype, version 0.1.0.** Start with the [demo](demo.py) and [quick start](#quick-start) to inspect a retrieval result. The prototype is designed for reproducible experiments and has not been validated as a production database.
 
-The core implementation and validation tests exist. It is designed to make the retrieval model inspectable and reproducible, not to serve as a production database.
+This branch contains the Python research code. The [Swift project on `main`](https://github.com/ctm-26/Social-Memory-Vault/tree/main) is a separate application.
 
 ## Why this exists
 
